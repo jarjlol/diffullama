@@ -1,0 +1,147 @@
+{
+  "dataset": "gsm_symbolic",
+  "models": [
+    "dream-base",
+    "llada-base"
+  ],
+  "n_questions": 250,
+  "tag": "",
+  "common_questions_only": true,
+  "table": {
+    "dream-base": {
+      "decision.listwise": 0.5142857142857142,
+      "decision.pointwise": 0.5319148936170213,
+      "first": 0.14184397163120568,
+      "majority": 0.3900709219858156,
+      "coverage": {
+        "decision.listwise": 0.9929078014184397,
+        "decision.pointwise": 1.0,
+        "first": 1.0,
+        "majority": 1.0
+      },
+      "random(exp.)": 0.15319148936170213,
+      "oracle": 0.6950354609929078,
+      "n": 141
+    },
+    "llada-base": {
+      "decision.listwise": 0.5460992907801419,
+      "decision.pointwise": 0.5602836879432624,
+      "first": 0.1773049645390071,
+      "majority": 0.36879432624113473,
+      "coverage": {
+        "decision.listwise": 1.0,
+        "decision.pointwise": 1.0,
+        "first": 1.0,
+        "majority": 1.0
+      },
+      "random(exp.)": 0.1794326241134752,
+      "oracle": 0.6737588652482269,
+      "n": 141
+    }
+  },
+  "macro": {
+    "decision.listwise": 0.530192502532928,
+    "decision.pointwise": 0.5460992907801419,
+    "first": 0.1595744680851064,
+    "majority": 0.37943262411347517,
+    "random(exp.)": 0.16631205673758864,
+    "oracle": 0.6843971631205674
+  },
+  "tests": {
+    "decision.listwise vs majority [dream-base]": {
+      "delta": 0.12142857142857139,
+      "p": 0.003326892852783203,
+      "n01": 7,
+      "n10": 24,
+      "n": 140
+    },
+    "decision.listwise vs majority [llada-base]": {
+      "delta": 0.17730496453900713,
+      "p": 1.6242265701293945e-06,
+      "n01": 2,
+      "n10": 27,
+      "n": 141
+    },
+    "decision.pointwise vs majority [dream-base]": {
+      "delta": 0.14184397163120566,
+      "p": 0.00032491423189640045,
+      "n01": 5,
+      "n10": 25,
+      "n": 141
+    },
+    "decision.pointwise vs majority [llada-base]": {
+      "delta": 0.19148936170212771,
+      "p": 1.1175870895385742e-07,
+      "n01": 1,
+      "n10": 28,
+      "n": 141
+    },
+    "decision.listwise vs majority": {
+      "delta": 0.15,
+      "ci95": [
+        0.10357142857142856,
+        0.19642857142857145
+      ],
+      "n_questions": 140,
+      "reps": 10000,
+      "per_model": {
+        "dream-base": {
+          "delta": 0.12142857142857143,
+          "ci95": [
+            0.04999999999999999,
+            0.2
+          ],
+          "n_questions": 140,
+          "reps": 10000
+        },
+        "llada-base": {
+          "delta": 0.1773049645390071,
+          "ci95": [
+            0.11347517730496448,
+            0.2482269503546099
+          ],
+          "n_questions": 141,
+          "reps": 10000
+        }
+      }
+    },
+    "decision.pointwise vs majority": {
+      "delta": 0.16666666666666666,
+      "ci95": [
+        0.1205673758865248,
+        0.21631205673758863
+      ],
+      "n_questions": 141,
+      "reps": 10000,
+      "per_model": {
+        "dream-base": {
+          "delta": 0.14184397163120568,
+          "ci95": [
+            0.07092198581560283,
+            0.21985815602836872
+          ],
+          "n_questions": 141,
+          "reps": 10000
+        },
+        "llada-base": {
+          "delta": 0.19148936170212766,
+          "ci95": [
+            0.12765957446808507,
+            0.26241134751773043
+          ],
+          "n_questions": 141,
+          "reps": 10000
+        }
+      }
+    },
+    "listwise_minus_majority": {
+      "delta": 0.15075987841945288,
+      "gsm8k_k64_delta": 0.052,
+      "gsm8k_k64_ci95": [
+        0.03,
+        0.074
+      ],
+      "shrinks_vs_gsm8k": false
+    }
+  }
+}

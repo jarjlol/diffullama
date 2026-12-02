@@ -1,0 +1,4 @@
+# Keep cached data byte-exact on every OS so the SHA-256 manifest verifies.
+pipeline/work/** -text -diff
+pipeline/work_ada/** -text -diff
+rerank_task/data/** -text -diff

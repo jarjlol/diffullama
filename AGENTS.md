@@ -37,6 +37,15 @@ Set `export HF_HOME=/path-to-huggingface/cache/` before running inference.
 - `LLaMA-Factory/`, `DiffuLLaMA-training/` — **vendored upstream forks. Do not restructure.**
 - `project-docs/` — the team's durable project record (decisions, facts, bugs, open questions)
 - `litreview/` — SOTA assignment: literature-review generation pipeline
+- `limitations/` — limitations assignment: multi-agent gap extraction + dismissal of all twelve gaps
+- `ideation/` — ideation assignment: ResearchAgent problem discovery and idea ranking
+  (to run it on the workstation: `ideation/WORKSTATION_RUN.md`)
+- `codification/` — codification assignment: codify the selected idea (1.1) via Arbor
+  (start at `codification/HANDOFF.md`; iteration-2 tasks per member: `codification/ITERATION_2_PROMPTS.md`,
+  begin with prompt T0; borrowed-ideas design: `codification/BORROWED_IDEAS.md`, second review with
+  Arbor-code findings: `codification/BORROWED_IDEAS_REVIEW.md`; runbook:
+  `codification/README.md`; wiring test: `python3 codification/pipeline/selftest.py`)
+- `project-docs/timeline.html` — plain-language history of the whole project with sources
 - `docs/` — triggered detail files for agents (this index points at them)
 
 ## Conventions
@@ -64,7 +73,7 @@ Read the matching file **before** working in that area. Do not preload the other
 - `docs/verification-standards.md` — how to verify claims, cite papers, avoid the recurring
   bug classes. **Triggers:** citation, paper, claim, novelty, verify, benchmark, index mapping
 - `docs/research-workstreams.md` — the assignment pipelines and how they're structured.
-  **Triggers:** litreview, limitations, survey, QUAL-SG, assignment, submission
+  **Triggers:** litreview, limitations, ideation, ResearchAgent, codification, Arbor, survey, QUAL-SG, assignment, submission
 - `docs/model-code.md` — upstream inference/training code and its known traps.
   **Triggers:** inference, sampling, remasking, attention, tokenizer, shift, mask token
 - `project-docs/README.md` — team decision log, established facts, open questions.

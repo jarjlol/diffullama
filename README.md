@@ -20,6 +20,8 @@
 | **1. Research Paper (4+1 pages)** | [`final_submission/paper/paper.pdf`](final_submission/paper/paper.pdf) | Editable IEEEtran LaTeX sources in [`final_submission/paper/latex/`](final_submission/paper/latex/) (4 body + 1 reference page, 23 verified references) |
 | **2. Project Report (4 pages)** | [`final_submission/report/report.pdf`](final_submission/report/report.pdf) | Observations & efforts across Tasks 1–5; source in [`final_submission/report/report.md`](final_submission/report/report.md) |
 | **3. Pipeline & Reproducibility** | [`final_submission/README.md`](final_submission/README.md) | Rerun commands, GPU notes, and 30 verified SHA-256 artifact digests; human/agent workflow in [`docs/pipeline-story.md`](docs/pipeline-story.md) |
+| **Reproduce the paper on CPU** | [`codification/REPRODUCE.md`](codification/REPRODUCE.md) | `python3 codification/reproduce_paper.py`: recomputes the paper's tables from the committed caches (61 checks, ~5 min, no GPU/API key); corrections in [`codification/ERRATA.md`](codification/ERRATA.md) |
+| **Supplementary notes (3 Dec)** | [`final_submission/SUPPLEMENT.md`](final_submission/SUPPLEMENT.md) | Background primer, related work by method, matched AR-sampling control (why diffusion samples need selection more), contribution beyond the prompt, critical analysis of every pipeline stage |
 
 ### Repository Map (Tasks 1–5)
 
@@ -28,8 +30,8 @@
 | Proposal & Decision Log | [`project-docs/`](project-docs/) (`main`) | Project brief, dated decision log, hardware/audit records |
 | Task 1: Literature Review | [`litreview/`](litreview/) (`main`) | Deterministic OpenAlex/arXiv retrieval, ranking, 48 verified refs, anchor-overlap eval |
 | Task 2: Limitation Extraction | [`limitations/`](limitations/) (`main`; multi-agent variant on `assignment/limitations-multiagent`) | Multi-agent extraction, analysis, review, citation verification, and judge pass |
-| Task 3: Research Ideation | `ideation/` on branch `assignment/research-ideation` | ResearchAgent generate/review/refine pipeline and audit |
-| Task 4: Codification & Reranking | `codification/` on `assignment/codification`, `iter2/aaditya`, `iter2/decision-rerank` | 5-DLM testbed, cut-text & step-budget diagnostics, CKA preservation, decision-model reranking (GSM8K $K=64/256$, HumanEval/HumanEval+, controls, GSM-Symbolic partial) |
+| Task 3: Research Ideation | [`ideation/`](ideation/) (`main`; history on `assignment/research-ideation`) | ResearchAgent generate/review/refine pipeline and audit |
+| Task 4: Codification & Reranking | [`codification/`](codification/) (`main`, merged 3 Dec from `assignment/codification`, `iter2/aaditya`, `iter2/decision-rerank`) | 5-DLM testbed, cut-text & step-budget diagnostics, CKA preservation, decision-model reranking (GSM8K $K=64/256$, HumanEval/HumanEval+, controls, GSM-Symbolic partial) |
 | Task 5: Paper, Report & Coordination | [`final_submission/`](final_submission/), [`docs/`](docs/), [`.issuemesh/`](.issuemesh/) (`main`) | Final 4+1 paper, 4-page report, reproducibility receipts, IssueMesh multi-agent ledger |
 
 ### Team Members — Group 3

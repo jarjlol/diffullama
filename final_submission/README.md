@@ -12,6 +12,18 @@ Build recorded at `main @ f19711b`, checked 26 Nov 16:05 IST: `paper/paper.pdf` 
 
 The canonical paper is the **LaTeX** build: `paper/latex/` → `paper/paper.pdf`. `paper/sections/*.md` and `paper/build.py` are the earlier Markdown build of the **pre-#106** paper (negative-result framing, with the CKA/preservation hypothesis that #107 removed); they are kept for history only and are **not** the submitted paper — see `paper/sections/README.md`. Branches `mesh/75-latex-paper` and `mesh/76-decision-paper` are superseded and kept only for history.
 
+## Added 3 Dec 2026: pipeline code and cached data on `main`
+
+The Task 4 pipeline code (`codification/`, `ideation/`) and every cached candidate, feature and
+decision-model response behind the paper are now on `main`, merged from the branches named in
+the tables below with their original commit history. From a fresh clone,
+`python3 codification/reproduce_paper.py` recomputes the paper's numbers on CPU (61 checks,
+about five minutes, no GPU or API key); see `codification/REPRODUCE.md`. Building it found a
+bug in two diagnostic controls (judge-alone and gold injection); the corrected numbers are in
+`codification/ERRATA.md`. The submitted PDFs are unchanged. `SUPPLEMENT.md` in this folder adds a background primer, a method-level related-work
+discussion, a matched AR-sampling control and a critical analysis of each pipeline stage's output. Statements below that the caches
+are git-ignored or live only on branches describe the repo as submitted on 26 Nov.
+
 ## Who writes what
 
 | Section | File | Issue | Owner |

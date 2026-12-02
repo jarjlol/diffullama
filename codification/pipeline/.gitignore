@@ -1,0 +1,8 @@
+# Cached candidates, features and decision-model results under work/ are
+# committed (see codification/REPRODUCE.md). Only the hidden-state tensors
+# (*.pt, ~6.4 GB) stay out of git.
+work/hidden/
+work/preservation_pq/
+*.pt
+__pycache__/
+third_party/

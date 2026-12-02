@@ -1,0 +1,17 @@
+{
+  "control": "closedbook",
+  "n": 250,
+  "correct": 225,
+  "accuracy": 0.9,
+  "chance": 0.5,
+  "ci95_wilson": [
+    0.8565473757413067,
+    0.9313455464589946
+  ],
+  "by_gold_position": {
+    "A|miss": 11,
+    "A|ok": 113,
+    "B|miss": 14,
+    "B|ok": 112
+  }
+}
