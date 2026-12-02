@@ -86,11 +86,14 @@ def main() -> int:
 
     if not (a.results and a.prompts):
         raise SystemExit("--eval needs --results and --prompts")
-    res = {r["uid"]: r for r in read_jsonl(a.results)}
+    # Key by (uid, model): Dream and LLaDA share question uids, and each model's
+    # prompt has its own option list. Keying by uid alone (the version used for
+    # the submitted paper) scored Dream prompts with LLaDA's responses.
+    res = {(r["uid"], r.get("model")): r for r in read_jsonl(a.results)}
     ok = n = 0
     gold_picked = gold_n = 0
     for req in read_jsonl(a.prompts):
-        rec = res.get(req["uid"])
+        rec = res.get((req["uid"], req.get("model")))
         if not rec or "probs" not in rec:
             continue
         probs = rec["probs"]
