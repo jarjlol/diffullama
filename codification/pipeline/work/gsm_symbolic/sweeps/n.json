@@ -1,0 +1,72 @@
+{
+  "dream-base|2": {
+    "n": 100,
+    "listwise": 0.25,
+    "majority": 0.16,
+    "first": 0.16,
+    "oracle": 0.27
+  },
+  "dream-base|4": {
+    "n": 100,
+    "listwise": 0.4,
+    "majority": 0.24,
+    "first": 0.16,
+    "oracle": 0.52
+  },
+  "dream-base|6": {
+    "n": 100,
+    "listwise": 0.48,
+    "majority": 0.34,
+    "first": 0.16,
+    "oracle": 0.62
+  },
+  "dream-base|8": {
+    "n": 100,
+    "listwise": 0.51,
+    "majority": 0.38,
+    "first": 0.16,
+    "oracle": 0.7
+  },
+  "dream-base|10": {
+    "n": 100,
+    "listwise": 0.61,
+    "majority": 0.46,
+    "first": 0.16,
+    "oracle": 0.78
+  },
+  "llada-base|2": {
+    "n": 100,
+    "listwise": 0.36,
+    "majority": 0.23,
+    "first": 0.23,
+    "oracle": 0.4
+  },
+  "llada-base|4": {
+    "n": 100,
+    "listwise": 0.46,
+    "majority": 0.34,
+    "first": 0.23,
+    "oracle": 0.56
+  },
+  "llada-base|6": {
+    "n": 100,
+    "listwise": 0.64,
+    "majority": 0.46,
+    "first": 0.23,
+    "oracle": 0.72
+  },
+  "llada-base|8": {
+    "n": 100,
+    "listwise": 0.7,
+    "majority": 0.51,
+    "first": 0.23,
+    "oracle": 0.8
+  },
+  "llada-base|10": {
+    "n": 100,
+    "listwise": 0.72,
+    "majority": 0.5,
+    "first": 0.23,
+    "oracle": 0.86
+  }
+}

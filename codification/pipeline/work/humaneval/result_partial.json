@@ -1,0 +1,56 @@
+{
+  "split": "test",
+  "models": [
+    "dream-base"
+  ],
+  "table": {
+    "dream-base": {
+      "ar.qwen7b.mean": 0.07246376811594203,
+      "ar.qwen7b.sum": 0.08695652173913043,
+      "decision.listwise": 0.4057971014492754,
+      "example-filter": 0.5072463768115942,
+      "first": 0.17391304347826086,
+      "random(exp.)": 0.1391304347826087,
+      "oracle": 0.5797101449275363,
+      "n": 69,
+      "coverage": {
+        "ar.qwen7b.mean": 1.0,
+        "ar.qwen7b.sum": 1.0,
+        "decision.listwise": 1.0,
+        "example-filter": 1.0,
+        "first": 1.0
+      }
+    }
+  },
+  "macro": {
+    "ar.qwen7b.mean": 0.07246376811594203,
+    "ar.qwen7b.sum": 0.08695652173913043,
+    "decision.listwise": 0.4057971014492754,
+    "example-filter": 0.5072463768115942,
+    "first": 0.17391304347826086,
+    "random(exp.)": 0.1391304347826087,
+    "oracle": 0.5797101449275363
+  },
+  "tests": {
+    "decision.listwise vs example-filter": {
+      "delta": -0.10144927536231885,
+      "p": 0.11846923828125,
+      "n01": 11,
+      "n10": 4,
+      "ci95": [
+        -0.2028985507246377,
+        0.0
+      ]
+    },
+    "decision.listwise vs first": {
+      "delta": 0.23188405797101452,
+      "p": 0.0008554458618164062,
+      "n01": 3,
+      "n10": 19,
+      "ci95": [
+        0.11594202898550725,
+        0.34782608695652173
+      ]
+    }
+  }
+}

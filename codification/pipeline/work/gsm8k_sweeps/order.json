@@ -1,0 +1,70 @@
+{
+  "per_model": {
+    "dream-base": {
+      "per_seed": {
+        "1": {
+          "n": 100,
+          "accuracy": 0.74
+        },
+        "2": {
+          "n": 100,
+          "accuracy": 0.72
+        },
+        "3": {
+          "n": 100,
+          "accuracy": 0.74
+        }
+      },
+      "n_common": 100,
+      "same_candidate_all3": 0.51,
+      "unpermuted_accuracy": 0.77,
+      "unpermuted_n": 100,
+      "plain_n10_accuracy": 0.77,
+      "plain_n10_n": 100
+    },
+    "llada-base": {
+      "per_seed": {
+        "1": {
+          "n": 100,
+          "accuracy": 0.8
+        },
+        "2": {
+          "n": 100,
+          "accuracy": 0.84
+        },
+        "3": {
+          "n": 100,
+          "accuracy": 0.83
+        }
+      },
+      "n_common": 100,
+      "same_candidate_all3": 0.47,
+      "unpermuted_accuracy": 0.84,
+      "unpermuted_n": 100,
+      "plain_n10_accuracy": 0.84,
+      "plain_n10_n": 100
+    }
+  },
+  "positions": {
+    "dream-base|A": 47,
+    "dream-base|B": 29,
+    "dream-base|C": 43,
+    "dream-base|D": 30,
+    "dream-base|E": 27,
+    "dream-base|F": 25,
+    "dream-base|G": 19,
+    "dream-base|H": 27,
+    "dream-base|I": 20,
+    "dream-base|J": 33,
+    "llada-base|A": 50,
+    "llada-base|B": 48,
+    "llada-base|C": 38,
+    "llada-base|D": 32,
+    "llada-base|E": 23,
+    "llada-base|F": 23,
+    "llada-base|G": 18,
+    "llada-base|H": 22,
+    "llada-base|I": 18,
+    "llada-base|J": 28
+  }
+}

@@ -1,2 +1,2 @@
-# Candidate caches are large and regenerable; the exported Arbor repo commits them.
-rerank_task/data/*/items.jsonl
+# The cached candidate files (rerank_task/data/*/items.jsonl) are committed so the
+# CPU evaluation can be rerun from a fresh clone; see REPRODUCE.md.

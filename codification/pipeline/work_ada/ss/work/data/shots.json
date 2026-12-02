@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Carrie harvested 200 tomatoes and 350 carrots on her farm. If she can sell a tomato for $1 and a carrot for $1.50, how much money can she make if she sells all of her tomatoes and carrots?",
+    "answer": "From selling her tomatoes, she can make 200 * $1 = $<<200*1=200>>200.\nFrom selling her carrots, she can make 350 * $1.50 = $<<350*1.5=525>>525.\nThe total amount of money she can make is $200 + $525 = $<<200+525=725>>725.\n#### 725"
+  },
+  {
+    "question": "I went to the music shop and there were CDs of The Life Journey for $100, A Day a Life for $50, and When You Rescind for $85 on display. If I bought 3 of each CD to share with my friends, what's the total amount of money I spent in the shop?",
+    "answer": "The total cost of The Life Journey is 3 × $100 = $<<3*100=300>>300.\nThe total cost of When You Rescind is 3 × $85 = $<<3*85=255>>255.\nThe total cost of A Day a Life is 3 × $50 = $<<3*50=150>>150.\nThe total cost for all the CDs is $150 + $255 + $300 = $<<150+255+300=705>>705.\n#### 705"
+  },
+  {
+    "question": "Rhett has been late on two of his monthly rent payments, but his landlord does not charge late fees and so he will be able to pay their total cost with 3/5 of his next month's salary after taxes. If he is currently paid $5000 per month and has to pay 10% tax, calculate his rent expense per month?",
+    "answer": "If Rhett is currently paid $5000 per month, he pays 10/100*$5000 = $<<10/100*5000=500>>500 in taxes.\nRhett has been late on two of his monthly rent payments and plans to pay them with 3/5*$4500=$<<3/5*4500=2700>>2700 from his salary after taxes.\nIf he is to pay $2700 for two late monthly rent payments, his monthly rent expense is $2700/2=$<<2700/2=1350>>1350\n#### 1350"
+  },
+  {
+    "question": "Matt's protein powder is 80% protein.  He weighs 80 kg and wants to eat 2 grams of protein per kilogram of body weight each day.  How much protein powder does he need to eat per week?",
+    "answer": "He wants to eat 80*2=<<80*2=160>>160 grams of protein a day\nThat means he needs 160/.8=<<160/.8=200>>200 grams of protein per day\nSo he needs 200*7=<<200*7=1400>>1400 grams per week\n#### 1400"
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "dev": {
+    "dream-base": {
+      "n": 200,
+      "always_majority": 0.7,
+      "always_listwise": 0.745,
+      "per_T": {
+        "4": {
+          "accuracy": 0.755,
+          "listwise_calls": 81,
+          "listwise_fraction": 0.405
+        },
+        "5": {
+          "accuracy": 0.755,
+          "listwise_calls": 102,
+          "listwise_fraction": 0.51
+        },
+        "6": {
+          "accuracy": 0.745,
+          "listwise_calls": 124,
+          "listwise_fraction": 0.62
+        }
+      }
+    },
+    "llada-base": {
+      "n": 200,
+      "always_majority": 0.745,
+      "always_listwise": 0.82,
+      "per_T": {
+        "4": {
+          "accuracy": 0.805,
+          "listwise_calls": 52,
+          "listwise_fraction": 0.26
+        },
+        "5": {
+          "accuracy": 0.825,
+          "listwise_calls": 67,
+          "listwise_fraction": 0.335
+        },
+        "6": {
+          "accuracy": 0.82,
+          "listwise_calls": 91,
+          "listwise_fraction": 0.455
+        }
+      }
+    }
+  },
+  "dev_macro": {
+    "4": 0.78,
+    "5": 0.79,
+    "6": 0.7825
+  },
+  "chosen_T": 5,
+  "test": {
+    "dream-base": {
+      "n": 140,
+      "always_majority": 0.39285714285714285,
+      "always_listwise": 0.5142857142857142,
+      "per_T": {
+        "4": {
+          "accuracy": 0.5071428571428571,
+          "listwise_calls": 121,
+          "listwise_fraction": 0.8642857142857143
+        },
+        "5": {
+          "accuracy": 0.5142857142857142,
+          "listwise_calls": 132,
+          "listwise_fraction": 0.9428571428571428
+        },
+        "6": {
+          "accuracy": 0.5142857142857142,
+          "listwise_calls": 138,
+          "listwise_fraction": 0.9857142857142858
+        }
+      }
+    },
+    "llada-base": {
+      "n": 150,
+      "always_majority": 0.3466666666666667,
+      "always_listwise": 0.5133333333333333,
+      "per_T": {
+        "4": {
+          "accuracy": 0.5,
+          "listwise_calls": 119,
+          "listwise_fraction": 0.7933333333333333
+        },
+        "5": {
+          "accuracy": 0.5133333333333333,
+          "listwise_calls": 135,
+          "listwise_fraction": 0.9
+        },
+        "6": {
+          "accuracy": 0.5133333333333333,
+          "listwise_calls": 142,
+          "listwise_fraction": 0.9466666666666667
+        }
+      }
+    }
+  }
+}

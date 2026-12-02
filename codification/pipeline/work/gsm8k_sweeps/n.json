@@ -1,0 +1,72 @@
+{
+  "dream-base|2": {
+    "n": 100,
+    "listwise": 0.51,
+    "majority": 0.41,
+    "first": 0.41,
+    "oracle": 0.59
+  },
+  "dream-base|4": {
+    "n": 100,
+    "listwise": 0.67,
+    "majority": 0.62,
+    "first": 0.41,
+    "oracle": 0.76
+  },
+  "dream-base|6": {
+    "n": 100,
+    "listwise": 0.71,
+    "majority": 0.68,
+    "first": 0.41,
+    "oracle": 0.8
+  },
+  "dream-base|8": {
+    "n": 100,
+    "listwise": 0.76,
+    "majority": 0.71,
+    "first": 0.41,
+    "oracle": 0.85
+  },
+  "dream-base|10": {
+    "n": 100,
+    "listwise": 0.77,
+    "majority": 0.7,
+    "first": 0.41,
+    "oracle": 0.86
+  },
+  "llada-base|2": {
+    "n": 100,
+    "listwise": 0.67,
+    "majority": 0.51,
+    "first": 0.51,
+    "oracle": 0.69
+  },
+  "llada-base|4": {
+    "n": 100,
+    "listwise": 0.77,
+    "majority": 0.66,
+    "first": 0.51,
+    "oracle": 0.82
+  },
+  "llada-base|6": {
+    "n": 100,
+    "listwise": 0.78,
+    "majority": 0.71,
+    "first": 0.51,
+    "oracle": 0.84
+  },
+  "llada-base|8": {
+    "n": 100,
+    "listwise": 0.83,
+    "majority": 0.72,
+    "first": 0.51,
+    "oracle": 0.92
+  },
+  "llada-base|10": {
+    "n": 100,
+    "listwise": 0.84,
+    "majority": 0.75,
+    "first": 0.51,
+    "oracle": 0.93
+  }
+}
