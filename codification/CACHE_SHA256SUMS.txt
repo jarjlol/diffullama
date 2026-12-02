@@ -19,6 +19,7 @@ d2f84eb5244e3d8dbeae89db92010167d59cc4f5abcf931c90f542cc4841c352  pipeline/work/
 416cb574b95cb89ff0a7d97d8b0dd1f03774f36affd73bf3c4708624ce4f8d66  pipeline/work/candidates/llada-base@k256/test.ext.jsonl
 42676e9ba5817d5fb59b9e77dfa0a51d37a3038b67fe753a3b33ae930b630076  pipeline/work/candidates/llada-base@k256/test.jsonl
 a4e354a2ef908b4a9a776058c4845a8bd8f2e55ce4eac553ffa8b9d9b1ec99b3  pipeline/work/candidates/llada-base@k32/test.jsonl
+65f5e243795d2ab1a13537e8bb5152570643b674743d01c0485e417f1ea88b72  pipeline/work/candidates/qwen2.5-7b-ar/test.jsonl
 a432a95c9d0977d257e308e353a2e0caef92b3fb3fed7795e333062d301c0a77  pipeline/work/data/dev.jsonl
 986ae9519465deee8dd0b22498cc890abf81b89969e3e1ea9dbf8292b30690e9  pipeline/work/data/shots.json
 d9258702ab6b55bb8a2387437f72c196fbe5d3418bad5b52b59b28297fb84a1c  pipeline/work/data/test.jsonl

@@ -20,7 +20,8 @@ the tables below with their original commit history. From a fresh clone,
 `python3 codification/reproduce_paper.py` recomputes the paper's numbers on CPU (61 checks,
 about five minutes, no GPU or API key); see `codification/REPRODUCE.md`. Building it found a
 bug in two diagnostic controls (judge-alone and gold injection); the corrected numbers are in
-`codification/ERRATA.md`. The submitted PDFs are unchanged. Statements below that the caches
+`codification/ERRATA.md`. The submitted PDFs are unchanged. `SUPPLEMENT.md` in this folder adds a background primer, a method-level related-work
+discussion, a matched AR-sampling control and a critical analysis of each pipeline stage's output. Statements below that the caches
 are git-ignored or live only on branches describe the repo as submitted on 26 Nov.
 
 ## Who writes what

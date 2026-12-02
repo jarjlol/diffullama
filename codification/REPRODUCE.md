@@ -6,6 +6,7 @@ reproduces them on CPU in about five minutes, with no GPU, model weights or API 
 ```sh
 git clone https://github.com/jarjlol/diffullama && cd diffullama
 python3 codification/reproduce_paper.py              # 61 checks, standard library only
+python3 codification/pipeline/ar_sampling_control.py analyze   # AR-sampling control (final_submission/SUPPLEMENT.md §3)
 python3 codification/reproduce_paper.py --with-exec  # + HumanEval+ re-execution (Linux, numpy)
 ```
 

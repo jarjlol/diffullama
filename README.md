@@ -21,6 +21,7 @@
 | **2. Project Report (4 pages)** | [`final_submission/report/report.pdf`](final_submission/report/report.pdf) | Observations & efforts across Tasks 1–5; source in [`final_submission/report/report.md`](final_submission/report/report.md) |
 | **3. Pipeline & Reproducibility** | [`final_submission/README.md`](final_submission/README.md) | Rerun commands, GPU notes, and 30 verified SHA-256 artifact digests; human/agent workflow in [`docs/pipeline-story.md`](docs/pipeline-story.md) |
 | **Reproduce the paper on CPU** | [`codification/REPRODUCE.md`](codification/REPRODUCE.md) | `python3 codification/reproduce_paper.py`: recomputes the paper's tables from the committed caches (61 checks, ~5 min, no GPU/API key); corrections in [`codification/ERRATA.md`](codification/ERRATA.md) |
+| **Supplementary notes (3 Dec)** | [`final_submission/SUPPLEMENT.md`](final_submission/SUPPLEMENT.md) | Background primer, related work by method, matched AR-sampling control (why diffusion samples need selection more), contribution beyond the prompt, critical analysis of every pipeline stage |
 
 ### Repository Map (Tasks 1–5)
 

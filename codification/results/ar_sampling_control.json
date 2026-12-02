@@ -1,0 +1,68 @@
+{
+  "qwen2.5-7b-ar": {
+    "n": 500,
+    "first": 0.816,
+    "majority": 0.9,
+    "oracle": 0.97,
+    "headroom": 0.15400000000000003,
+    "majority_gain": 0.08400000000000007,
+    "share_closed": 0.5454545454545459,
+    "mean_distinct_answers": 2.222
+  },
+  "dream-base": {
+    "n": 500,
+    "first": 0.404,
+    "majority": 0.724,
+    "oracle": 0.878,
+    "headroom": 0.474,
+    "majority_gain": 0.31999999999999995,
+    "share_closed": 0.6751054852320675,
+    "mean_distinct_answers": 5.896
+  },
+  "llada-base": {
+    "n": 500,
+    "first": 0.486,
+    "majority": 0.732,
+    "oracle": 0.892,
+    "headroom": 0.406,
+    "majority_gain": 0.246,
+    "share_closed": 0.605911330049261,
+    "mean_distinct_answers": 5.05
+  },
+  "dream-base@k256": {
+    "n": 185,
+    "first": 0.7405405405405405,
+    "majority": 0.8432432432432433,
+    "oracle": 0.9351351351351351,
+    "headroom": 0.1945945945945946,
+    "majority_gain": 0.10270270270270276,
+    "share_closed": 0.527777777777778,
+    "mean_distinct_answers": 2.6054054054054054
+  },
+  "llada-base@k256": {
+    "n": 192,
+    "first": 0.7239583333333334,
+    "majority": 0.7916666666666666,
+    "oracle": 0.8958333333333334,
+    "headroom": 0.171875,
+    "majority_gain": 0.06770833333333326,
+    "share_closed": 0.39393939393939353,
+    "mean_distinct_answers": 2.1197916666666665
+  },
+  "dream_minus_ar_headroom": {
+    "delta": 0.32,
+    "ci95": [
+      0.266,
+      0.374
+    ],
+    "n": 500
+  },
+  "dream_minus_ar_majority_gain": {
+    "delta": 0.236,
+    "ci95": [
+      0.184,
+      0.288
+    ],
+    "n": 500
+  }
+}
