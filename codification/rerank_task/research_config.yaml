@@ -1,0 +1,26 @@
+# Arbor project config (auto-loaded from the task root). Fill in model + base_url
+# for the workstation's vLLM server; see ../README.md "Run Arbor".
+llm:
+  provider: openai-chat                 # Arbor's documented choice for a self-hosted vLLM endpoint
+  model: Qwen/Qwen3.8-27B-FP8           # whatever `vllm serve` is serving (same as the ideation run)
+  base_url: http://127.0.0.1:8000/v1
+  api_key: dummy
+  reasoning_effort: medium
+
+max_cycles: 12
+executor_max_turns: 40
+
+coordinator:
+  max_depth: 2
+  # Soft hint only. In Arbor v0.1.4 this number appears in the coordinator prompt
+  # ("B_dev exceeds trunk_score by >= ~X%") but the merge gate (src/coordinator/
+  # tools/git_ops.py) merges on ANY strict held-out gain and only logs a warning
+  # below it. Enforce a real margin at review time (../BORROWED_IDEAS_REVIEW.md §3).
+  merge_threshold: 1.0
+
+ui:
+  # review: every proposed idea waits for approve / skip / "edit <note>" before any compute.
+  # Our replies are the feedback the brief asks for; they are logged verbatim in ITERATION_1.md.
+  # An idea nobody answers within review_timeout is approved, so the run never stalls.
+  interaction_mode: review
+  review_timeout: 900
